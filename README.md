@@ -1,4 +1,6 @@
 # Royal-Casino-Game
+<img width="1493" height="640" alt="51eff49d-ce13-426c-a397-3a0e951ae1c4" src="https://github.com/user-attachments/assets/d7eba66c-bff9-48b2-9f06-6304dbc1c619" />
+
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/Version-v1.0-2ea44f)
 ![License](https://img.shields.io/badge/Game-3--Card%20Casino-gold)
