@@ -46,7 +46,7 @@ else:
         print("Let's get rolling")
         while True:
             bet_1=int(input("Player may place the first bet:- "))
-            bet_2=random.randint(100,1000)
+            bet_2=random.randint(100,10000)
             print("-"*60)
             print("The bet placed by player_1 is $",bet_1)
             print("The bet placed by player_2 is $",bet_2)
@@ -59,7 +59,7 @@ else:
             if p_1 in [ "yes","y","n","no","nah","yeah"]:
                 if p_1 in ["yes","y","yeah"]:
                     bet_3=int(input("Player may place the second bet:- "))
-                    bet_4=random.randint(100,1000)
+                    bet_4=random.randint(100,10000)
                     print("-"*60)
                     print("The bet placed by player_1 is $",bet_3)
                     print("The bet placed by player_2 is $",bet_4)
@@ -68,7 +68,7 @@ else:
                     if p_2 in [ "yes","y","n","no","nah","yeah"]:
                         if p_2 in ["yes","y","yeah"]:
                             bet_5=int(input("Player may place the third bet:- "))
-                            bet_6=random.randint(100,1000)
+                            bet_6=random.randint(100,10000)
                             print("-"*60)
                             print("The bet placed by player_1 is $",bet_5)
                             print("The bet placed by player_2 is $",bet_6)
@@ -77,7 +77,7 @@ else:
                             if p_3 in [ "yes","y","n","no","nah","yeah"]:
                                 if p_3 in ["yes","y","yeah"]:
                                     bet_7=int(input("Player may place the fourth bet:- "))
-                                    bet_8=random.randint(100,1000)
+                                    bet_8=random.randint(100,10000)
                                     print("-"*60)
                                     print("The bet placed by player_1 is $",bet_7)
                                     print("The bet placed by player_2 is $",bet_8)
